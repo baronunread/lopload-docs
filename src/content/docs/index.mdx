@@ -1,0 +1,43 @@
+---
+title: Lopload
+description: A desktop file manager for S3-compatible storage.
+template: splash
+hero:
+  tagline: S3 stands for "Simple Storage Service" — Lopload holds it to that. Browse any S3-compatible storage as plain folders and files, on Windows, macOS, and Linux.
+  image:
+    light: ../../assets/logo-light.svg
+    dark: ../../assets/logo-dark.svg
+    alt: The Lopload logo
+  actions:
+    - text: Get started
+      link: /guides/installation/
+      icon: right-arrow
+    - text: Download
+      link: https://github.com/baronunread/lopload/releases/latest
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## What makes it different
+
+<CardGrid stagger>
+	<Card title="Verified uploads" icon="approve-check-circle">
+		Every file is checked after transfer — local MD5 vs server ETag. A
+		truncated transfer can never produce a false "done."
+		[Learn more](/guides/transfers/).
+	</Card>
+	<Card title="Credentials in the keychain" icon="seti:lock">
+		Credentials live only in the OS keychain — never in config files,
+		databases, or logs. [Security model](/reference/security/).
+	</Card>
+	<Card title="Recoverable trash" icon="random">
+		Deletes move files to a Trash you can restore from, instead of
+		destroying them immediately. [Trash & recovery](/guides/trash/).
+	</Card>
+	<Card title="Share links" icon="external">
+		Generate a presigned link with a picked expiry, right from the file
+		row. [Share links](/guides/share-links/).
+	</Card>
+</CardGrid>
