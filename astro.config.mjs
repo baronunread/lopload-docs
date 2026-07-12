@@ -24,6 +24,39 @@ export default defineConfig({
       editLink: {
         baseUrl: "https://github.com/baronunread/lopload-docs/edit/main/",
       },
+      // Starlight emits og:title/description/url per page by itself; this
+      // adds the shared social card (public/og.png, regenerated from
+      // lopload-site/og/og.html).
+      head: [
+        {
+          tag: "meta",
+          attrs: {
+            property: "og:image",
+            content: "https://docs.lopload.com/og.png",
+          },
+        },
+        { tag: "meta", attrs: { property: "og:image:width", content: "1200" } },
+        { tag: "meta", attrs: { property: "og:image:height", content: "630" } },
+        {
+          tag: "meta",
+          attrs: {
+            property: "og:image:alt",
+            content:
+              "Lopload — S3 storage, actually simple. Free & open source on Windows, macOS, and Linux.",
+          },
+        },
+        {
+          tag: "meta",
+          attrs: { name: "twitter:card", content: "summary_large_image" },
+        },
+        {
+          tag: "meta",
+          attrs: {
+            name: "twitter:image",
+            content: "https://docs.lopload.com/og.png",
+          },
+        },
+      ],
       customCss: [
         "@fontsource/nunito/700.css",
         "@fontsource/inter/400.css",
