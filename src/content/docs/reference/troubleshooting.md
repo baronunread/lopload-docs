@@ -26,8 +26,16 @@ Vite in a plain browser tab, which can't run the app.
 
 ## Logs
 
-On macOS, the app writes JSON-line logs to `~/Library/Logs/com.lopload/`.
-Searching them for `ERROR` is usually the fastest way to find what went
+The app writes JSON-line logs (one object per line) to the platform's
+standard log directory, under `lopload-<timestamp>.log` files:
+
+| Platform | Location |
+|---|---|
+| macOS | `~/Library/Logs/com.lopload/` |
+| Linux | `~/.local/share/com.lopload/` |
+| Windows | `%LOCALAPPDATA%\com.lopload\logs` |
+
+Searching them for `"ERROR"` is usually the fastest way to find what went
 wrong.
 
 ## Still stuck?
