@@ -8,8 +8,15 @@ Lopload checks GitHub Releases for a new version:
 - on startup, and
 - at most every 24 hours while the app stays open.
 
-When an update is available you get a **"restart to update"** prompt —
-never a forced or silent update.
+When an update is available, a non-intrusive banner appears at the top of
+the app. It's a two-step flow, and you're always in control:
+
+1. **Update** — downloads and stages the new version in the background,
+   with a progress bar. It won't interrupt anything you're doing.
+2. **Restart now** — relaunches into the staged version when you choose.
+
+It's never a forced or silent update. If you have transfers in flight, the
+banner warns you that restarting will interrupt them.
 
 ## Signature verification
 
