@@ -20,3 +20,7 @@ and nothing disappears behind your back.
 
 Transfers show live progress in the file list, and Lopload can notify you
 via system notifications when long transfers finish.
+
+Moving a folder also reports progress in the transfer widget rather than
+blocking on a dialog, so you can keep working while a large move runs in the
+background.
