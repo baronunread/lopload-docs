@@ -48,6 +48,10 @@ every 24 hours while it stays open) and offers a "restart to update" prompt —
 never a forced or silent update. See [Auto-updates](/reference/auto-updates/)
 for how updates are signed and verified.
 
+The Windows portable `.exe` does not include the installer-based updater, so it
+skips automatic checks. Download a newer portable release manually when you want
+to update.
+
 ## Building from source
 
 ```sh

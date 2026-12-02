@@ -18,6 +18,14 @@ the app. It's a two-step flow, and you're always in control:
 It's never a forced or silent update. If you have transfers in flight, the
 banner warns you that restarting will interrupt them.
 
+## Portable builds
+
+The Windows portable `.exe` does not use the bundled updater. When running the
+portable build, Lopload skips periodic update checks and hides the auto-update
+settings toggle. Download a newer portable release manually from the
+[releases page](https://github.com/baronunread/lopload/releases/latest) when you
+want to update.
+
 ## Signature verification
 
 Updates are signed with a [minisign](https://jedisct1.github.io/minisign/)
